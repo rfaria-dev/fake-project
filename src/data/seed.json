@@ -1,0 +1,214 @@
+{
+  "items": [
+    {
+      "id": "posto1",
+      "type": "rect",
+      "x": 115,
+      "y": 115,
+      "width": 180,
+      "height": 90,
+      "rotation": 0,
+      "label": "Posto 1"
+    },
+    {
+      "id": "1768355288103_5522b6d7e319e8",
+      "type": "rect",
+      "x": 332.99998555501395,
+      "y": 115.00000032465505,
+      "width": 200,
+      "height": 90,
+      "rotation": 0,
+      "label": "Posto 2"
+    },
+    {
+      "id": "1768355290967_c5b344bdde2768",
+      "type": "rect",
+      "x": 551.9999707031269,
+      "y": 115.00000032465505,
+      "width": 200,
+      "height": 90,
+      "rotation": 0,
+      "label": "Posto 3"
+    },
+    {
+      "id": "1768355294461_6525fa761d635",
+      "type": "rect",
+      "x": 553.9999705674932,
+      "y": 227.9999929874506,
+      "width": 200,
+      "height": 90,
+      "rotation": 0,
+      "label": "Posto 4"
+    },
+    {
+      "id": "1768355298659_09842d2607d83",
+      "type": "rect",
+      "x": 774.9999555799725,
+      "y": 118.00000012986203,
+      "width": 200,
+      "height": 90,
+      "rotation": 0,
+      "label": "Posto 5"
+    },
+    {
+      "id": "1768355301959_19dda5e47ec96",
+      "type": "rect",
+      "x": 996.9999405246351,
+      "y": 116.00000025972406,
+      "width": 200,
+      "height": 90,
+      "rotation": 0,
+      "label": "Posto 6"
+    },
+    {
+      "id": "1768355306518_bb0167bf76b3d",
+      "type": "rect",
+      "x": 1210.9999260118323,
+      "y": 115.00000032465505,
+      "width": 200,
+      "height": 90,
+      "rotation": 0,
+      "label": "Posto 7"
+    },
+    {
+      "id": "1768355315255_77e1273fa0328",
+      "type": "rect",
+      "x": 1210.9999260118323,
+      "y": 221.99999337703667,
+      "width": 200,
+      "height": 90,
+      "rotation": 0,
+      "label": "Posto 8"
+    },
+    {
+      "id": "1768355321329_cf46159d0f7478",
+      "type": "rect",
+      "x": 1215.9999257405648,
+      "y": 323.99997556604114,
+      "width": 200,
+      "height": 90,
+      "rotation": 0,
+      "label": "Posto 9"
+    },
+    {
+      "id": "1768355327621_bf2cf6116f6008",
+      "type": "rect",
+      "x": 1213.9999258083817,
+      "y": 430.999979806455,
+      "width": 200,
+      "height": 90,
+      "rotation": 0,
+      "label": "Posto 10"
+    },
+    {
+      "id": "1768355374413_0eb7b8172862",
+      "type": "rect",
+      "x": 1213.9999258083817,
+      "y": 539.9999727289745,
+      "width": 200,
+      "height": 90,
+      "rotation": 0,
+      "label": "Posto 11"
+    }
+  ],
+  "workers": [
+    {
+      "id": "w1",
+      "name": "Carlos Silva",
+      "role": "Operador de Máquinas",
+      "status": "available",
+      "skills": ["Montagem", "Operação", "Manutenção"],
+      "shift": "Manhã (06:00 - 14:00)",
+      "sector": "Linha A",
+      "postoId": "posto1",
+      "contact": "(11) 98765-4321",
+      "lastActivity": "há 5 minutos"
+    },
+    {
+      "id": "w2",
+      "name": "Ana Rodrigues",
+      "role": "Técnica de Qualidade",
+      "status": "busy",
+      "skills": ["Inspeção", "Qualidade"],
+      "shift": "Manhã (06:00 - 14:00)",
+      "sector": "Qualidade",
+      "postoId": "posto2",
+      "currentAssignment": "Inspeção Posto 2",
+      "contact": "(11) 91234-5678",
+      "lastActivity": "há 2 minutos"
+    },
+    {
+      "id": "w3",
+      "name": "João Pereira",
+      "role": "Soldador",
+      "status": "available",
+      "skills": ["Soldagem", "Montagem"],
+      "shift": "Tarde (14:00 - 22:00)",
+      "sector": "Linha B",
+      "postoId": "posto1",
+      "contact": "(11) 99876-5432",
+      "lastActivity": "há 10 minutos"
+    },
+    {
+      "id": "w4",
+      "name": "Maria Santos",
+      "role": "Supervisora",
+      "status": "busy",
+      "skills": ["Qualidade", "Logística", "Operação"],
+      "shift": "Manhã (06:00 - 14:00)",
+      "sector": "Supervisão",
+      "postoId": "posto2",
+      "currentAssignment": "Reunião de planejamento",
+      "contact": "(11) 97654-3210",
+      "lastActivity": "há 1 minuto"
+    },
+    {
+      "id": "w5",
+      "name": "Pedro Oliveira",
+      "role": "Embalador",
+      "status": "offline",
+      "skills": ["Embalagem", "Logística"],
+      "shift": "Noite (22:00 - 06:00)",
+      "sector": "Expedição",
+      "postoId": "posto1",
+      "lastActivity": "há 4 horas"
+    },
+    {
+      "id": "w6",
+      "name": "Fernanda Costa",
+      "role": "Técnica de Manutenção",
+      "status": "available",
+      "skills": ["Manutenção", "Operação"],
+      "shift": "Manhã (06:00 - 14:00)",
+      "sector": "Manutenção",
+      "postoId": "posto2",
+      "contact": "(11) 95432-1098",
+      "lastActivity": "há 8 minutos"
+    },
+    {
+      "id": "w7",
+      "name": "Ricardo Almeida",
+      "role": "Operador de Empilhadeira",
+      "status": "busy",
+      "skills": ["Logística", "Operação"],
+      "shift": "Manhã (06:00 - 14:00)",
+      "sector": "Logística",
+      "postoId": "posto2",
+      "currentAssignment": "Movimentação de materiais",
+      "contact": "(11) 94321-0987",
+      "lastActivity": "há 3 minutos"
+    },
+    {
+      "name": "addaw",
+      "role": "awd",
+      "status": "available",
+      "skills": ["Qualidade"],
+      "shift": "Manhã (06:00 - 14:00)",
+      "sector": "",
+      "contact": "",
+      "id": "1768360711456_fc876f92710cc",
+      "postoId": "1768355315255_77e1273fa0328",
+      "lastActivity": "agora"
+    }
+  ]
+}
